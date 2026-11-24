@@ -9,7 +9,7 @@ permalink: /talks/
 {% assign countries = talks | map: "country" | uniq %}
 
 <h1>Talks</h1>
-<p class="page-lead">Presentations of my research at international conferences, and the events I have helped organise. Hover over a talk to find it on the map, or click a city to see what I presented there.</p>
+<p class="page-lead">Presentations of my research at international conferences, invited talks, and the events I have helped organise. Hover over a talk to find it on the map, or click a city to see what I presented there.</p>
 
 <div class="talks-filters pub-filters" role="group" aria-label="Filter talks">
   <button type="button" class="pub-filter active" data-filter="all" aria-pressed="true">All</button>
@@ -25,18 +25,21 @@ permalink: /talks/
     <section class="talk-year" data-year="{{ g.name }}">
       <h2 class="talk-year-head">{{ g.name }}</h2>
       {% for t in g.items %}
-      {% assign paper = site.publications | where_exp: "p", "p.pdf == t.paper" | first %}
+      {% assign paper = nil %}{% if t.paper %}{% assign paper = site.publications | where_exp: "p", "p.pdf == t.paper" | first %}{% endif %}
       <article class="talk-card" data-year="{{ t.year }}" data-kind="talk" data-place="{{ t.city }}, {{ t.country }}" data-lat="{{ t.lat }}" data-lng="{{ t.lng }}"{% if t.online %} data-online="1"{% endif %}>
         <div class="talk-meta">
           <span class="talk-venue">{{ t.venue }}</span>
           <span class="talk-where"><i class="fa fa-map-marker"></i> {{ t.city }}, {{ t.country }}</span>
           {% if t.online %}<span class="talk-online">Online</span>{% endif %}
+          {% if t.kind == "invited" %}<span class="talk-online">Invited talk</span>{% endif %}
           {% if t.upcoming %}<span class="talk-online talk-upcoming">Upcoming · {{ t.when }}</span>{% endif %}
         </div>
         <h3>{{ t.title }}</h3>
         <p class="talk-authors">{% include publication-authors.html authors=t.authors %}</p>
         <p class="talk-conf">{{ t.conf }}</p>
+        {% if t.description %}<p class="talk-description">{{ t.description }}</p>{% endif %}
         <div class="talk-links">
+          {% if t.link %}<a class="talk-link" href="{{ t.link }}" target="_blank"><i class="fa fa-calendar"></i> {{ t.link_label | default: "Event page" }}</a>{% endif %}
           {% if paper %}<a class="talk-link" href="{{ paper.url | relative_url }}"><i class="fa fa-file-text-o"></i> Paper</a>{% endif %}
           {% include has-pdf.html name=paper.pdf %}{% if has_pdf %}<a class="talk-link" href="{{ site.baseurl }}/publications/{{ paper.pdf }}.pdf" target="_blank"><i class="fa fa-download"></i> PDF</a>{% endif %}
           {% if paper.doi %}<a class="talk-link" href="https://doi.org/{{ paper.doi }}" target="_blank">DOI</a>{% endif %}

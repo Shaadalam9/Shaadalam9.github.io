@@ -1431,3 +1431,5 @@ a.btn-abstract, a.btn-bib { color: var(--ink-text) !important; }
 :root[data-theme="dark"] .tool-ico-invert { filter: invert(1) hue-rotate(180deg); }
 
 .talk-upcoming { color: var(--accent-text); border-color: var(--accent); }
+
+.talk-description { font-size: 14px; margin: 0 0 10px; color: var(--text); }

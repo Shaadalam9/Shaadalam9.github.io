@@ -14,6 +14,37 @@
   upcoming: true
   paper: alam2027pedestrians
 
+- authors: Alam, M. S.
+  title: "From Public Video to Open Mobility Data: Reproducible Global Traffic Research with YouTube and AI"
+  venue: OSC/e lunch meetup
+  conf: "Community lunch meetup of the Open Science Community Eindhoven (OSC/e), TU/e Library, Atlas 11.320, TU Eindhoven"
+  city: Eindhoven
+  country: The Netherlands
+  lat: 51.4486
+  lng: 5.4907
+  year: 2026
+  kind: invited
+  upcoming: true
+  when: 10 December 2026, 12:30–13:30
+  link: https://forms.cloud.microsoft/e/2zQ2wx4L6A
+  link_label: Register (lunch provided)
+  description: How we turn public YouTube video into reproducible, versioned mobility datasets without redistributing the videos. The talk covers CROWD, the Pedestrian planet study of crossing behaviour across countries, and our continuously updated dataset pipelines, with a focus on provenance, dataset versioning, copyright, privacy and transparent automated annotation.
+
+- authors: Alam, M. S.
+  title: "Processing 32,854 Hours of Global Dashcam Video: Lessons from the CROWD Workflow"
+  venue: SURF ACUD 2026
+  conf: "Advanced Computing User Day 2026 (SURF), KIT Royal Tropical Institute, Amsterdam"
+  city: Amsterdam
+  country: The Netherlands
+  lat: 52.3622
+  lng: 4.9218
+  year: 2026
+  upcoming: true
+  when: 8 December 2026, 15:35, Emma Room
+  link: https://pretalx.surf.nl/acud-2026/talk/NEXMEL/
+  link_label: Programme
+  description: CROWD as a case study in turning tens of thousands of hours of web video into reusable research data with YOLO11x detection and BoT-SORT tracking on the TU/e Supercomputing Center and SURF's national infrastructure, and the computing decisions, release validation and reproducibility lessons behind it.
+
 - authors: Alam, M. S., & Bazilinskyy, P.
   title: "What Can Public Traffic Cameras Reveal? A Short Horizon Privacy Audit Using Open Source Vehicle Tracking"
   venue: UbiComp 2026
