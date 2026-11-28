@@ -47,16 +47,16 @@
   institution_url: https://researchportal.hw.ac.uk/en/persons/ignacio-carlucho
 
 - name: Wolfram Remlinger
-  name_url: 
-  field: User Interface, Shuttle Bus
+  name_url: https://www.iktd.uni-stuttgart.de/en/institute/team/Remlinger/
+  field: Interior Design Engineering, User Interfaces
   institution: University of Stuttgart
-  institution_url: https://www.iktd.uni-stuttgart.de/en/institute/team/Remlinger/
+  institution_url: https://www.iktd.uni-stuttgart.de/en/
 
 - name: Thirumanikandan Subramanian
-  name_url: 
-  field: User Interface, Mixed Reality
+  name_url: https://www.iktd.uni-stuttgart.de/en/institute/team/Subramanian/
+  field: Mixed Reality, Vehicle Interiors
   institution: University of Stuttgart
-  institution_url: https://www.iktd.uni-stuttgart.de/institut/team/Subramanian/
+  institution_url: https://www.iktd.uni-stuttgart.de/en/
 
 - name: Sanjeev Ramkumar Sudha
   name_url: https://www.ntnu.edu/employees/sanjeevr
@@ -69,3 +69,21 @@
   field: Mobile Robotics
   institution: NTNU
   institution_url: https://www.ntnu.edu/
+
+- name: Marius Hoggenmueller
+  name_url: https://sydney.edu.au/architecture/about/our-people/academic-staff/marius-hoggenmueller.html
+  field: Human-Robot Interaction, Urban Robotics
+  institution: University of Sydney
+  institution_url: https://www.sydney.edu.au/
+
+- name: Alexandros Rouchitsas
+  name_url: https://scholar.google.com/citations?user=Y0Fc-HoAAAAJ&hl=en
+  field: External HMI, Pedestrian–AV Interaction
+  institution: KTG Research & Innovation
+  institution_url: https://ktg-research.eu/
+
+- name: Fei Dou
+  name_url: https://fayedou.github.io/
+  field: Machine Learning, Ubiquitous Computing
+  institution: University of Georgia
+  institution_url: https://www.ai.uga.edu/directory/people/fei-dou

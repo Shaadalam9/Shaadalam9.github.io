@@ -1,11 +1,12 @@
 ---
 layout: publication
-title: "A global dataset of continuous urban dashcam driving"
+title: "CROWD: A global dataset of continuous urban dashcam driving"
 authors: Alam, M. S., Bazilinska, O., Bazilinskyy, P.
 pdf: alam2026crowd
 image: alam2026crowd.jpg
-display: In preparation.
-year:
+display: Scientific Data (accepted)
+year: 2026
+type: journal
 doi:
 suppmat: https://doi.org/10.4121/06e9bb9a-a064-412b-b0f3-9ac5dd62ea16
 code: https://github.com/crowd-dataset/crowd

@@ -10,6 +10,9 @@
   headline: 'Talk at SURF''s <a href="https://pretalx.surf.nl/acud-2026/talk/NEXMEL/">Advanced Computing User Day 2026</a> in Amsterdam on 8 December: <em>Processing 32,854 hours of global dashcam video, lessons from the CROWD workflow</em>.'
 
 - date: Nov 2026
+  headline: Our dataset paper <a href="/publications/alam2026crowd.html">CROWD, a global dataset of continuous urban dashcam driving</a>, was accepted in <strong><em>Scientific Data</em></strong> (Nature Portfolio).
+
+- date: Nov 2026
   headline: Our paper <a href="/publications/alam2027pedestrians.html">What pedestrians lack around the world</a>, on auditing street infrastructure in 75 cities with on-device vision-language models, was accepted for an oral presentation at <strong>IHIET-AI 2027</strong> in Palma de Mallorca (5–7 April 2027).
 
 - date: Oct 2026

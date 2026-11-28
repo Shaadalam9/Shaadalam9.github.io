@@ -1,10 +1,11 @@
-@misc{alam2026crowd,
-  title         = {A global dataset of continuous urban dashcam driving},
+@article{alam2026crowd,
+  title         = {{CROWD}: A global dataset of continuous urban dashcam driving},
   author        = {Alam, Md Shadab and Bazilinska, Olena and Bazilinskyy, Pavlo},
+  journal       = {Scientific Data},
   year          = {2026},
+  note          = {Accepted for publication},
   eprint        = {2604.01044},
   archivePrefix = {arXiv},
   primaryClass  = {cs.CV},
-  doi           = {10.48550/arXiv.2604.01044},
   url           = {https://arxiv.org/abs/2604.01044}
 }
