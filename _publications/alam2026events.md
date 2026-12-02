@@ -1,11 +1,12 @@
 ---
 layout: publication
-title: "Collision Patterns and Reporting Blind Spots in 971 California Autonomous Vehicle Crash Reports"
+title: "Collision Patterns and Evidence Availability in 971 California Autonomous Vehicle Collision Reports"
 authors: Alam, M. S., Zhang, L., Li, J., Dou, F., Bazilinskyy, P.
 pdf: alam2026events
 image: alam2026events.jpg
-display: In preparation.
-year: 
+display: Traffic Injury Prevention (accepted)
+year: 2026
+type: journal
 doi:
 suppmat: 
 code: https://github.com/bazilinskyy/llm-events

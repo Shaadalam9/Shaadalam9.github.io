@@ -408,7 +408,8 @@ a.chip:hover { border-color: var(--accent); color: var(--heading); }
 
 .paper-card img {
   width: 100%;
-  height: 170px;
+  height: auto;
+  aspect-ratio: 16 / 9;
   object-fit: cover;
   margin: 0 !important;
   border-radius: 0 !important;
@@ -1373,12 +1374,13 @@ a.btn-abstract, a.btn-bib { color: var(--ink-text) !important; }
 
 // Thumbnail column keeps its share of the row; the picture height is capped
 #gridid .publication-entry .flex-container { flex-wrap: nowrap; gap: 16px; justify-content: flex-start; }
-#gridid .publication-entry .flex-item1 { flex: 0 0 15%; width: 15%; min-width: 120px; padding: 5px 0; }
+// 16:9 box (196 x 110), the shape of the publication pictures, so nothing is cropped
+#gridid .publication-entry .flex-item1 { flex: 0 0 196px; width: 196px; min-width: 196px; padding: 5px 0; }
 #gridid .publication-entry .flex-item2 { flex: 1 1 auto; width: auto; min-width: 0; }
 #gridid .publication-entry img { aspect-ratio: auto; height: 110px; }
 
 @media (max-width: 600px) {
-  #gridid .publication-entry .flex-item1 { flex-basis: 96px; width: 96px; min-width: 96px; }
+  #gridid .publication-entry .flex-item1 { flex-basis: 128px; width: 128px; min-width: 128px; }
   #gridid .publication-entry img { height: 72px; }
 }
 
