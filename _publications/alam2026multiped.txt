@@ -1,8 +1,9 @@
 @article{alam2026multiped,
-  title    = {Perceived crossing risk in multipedestrian encounters with automated vehicles: Effects of yielding, {eHMIs}, and pedestrian position},
+  title    = {Perceived crossing risk in multipedestrian encounters with automated vehicles: Vehicle yielding, {eHMI}, and pedestrian configuration},
   author   = {Alam, Md Shadab and Dey, Debargha and Martens, Marieke H. and Bazilinskyy, Pavlo},
   journal  = {Journal of Transportation Safety \& Security},
   year     = {2026},
-  note     = {Accepted for publication},
-  keywords = {Pedestrian safety, Automated vehicle, Crossing risk, eHMI, Virtual reality}
+  doi      = {10.1080/19439962.2026.2777426},
+  url      = {https://doi.org/10.1080/19439962.2026.2777426},
+  keywords = {Pedestrian safety, Automated vehicle, Perceived crossing risk, External human--machine interface (eHMI), Virtual reality, Multipedestrian interaction}
 }

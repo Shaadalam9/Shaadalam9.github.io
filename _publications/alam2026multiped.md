@@ -1,13 +1,14 @@
 ---
 layout: publication
-title: "Perceived Crossing Risk in Multipedestrian Encounters with Automated Vehicles: Effects of Yielding, eHMIs, and Pedestrian Position"
+title: "Perceived Crossing Risk in Multipedestrian Encounters with Automated Vehicles: Vehicle Yielding, eHMI, and Pedestrian Configuration"
 authors: Alam, M. S., Dey, D., Martens, M. H., Bazilinskyy, P.
 pdf: alam2026multiped
 image: alam2026multiped.jpg
-display: Journal of Transportation Safety & Security (accepted)
+display: Journal of Transportation Safety & Security
 year: 2026
 type: journal
-doi: 
+doi: 10.1080/19439962.2026.2777426
 code: https://github.com/bazilinskyy/multiped
-abstract: "This virtual reality study examined how pedestrian spacing and relative position influence perceived crossing risk during encounters with an automated vehicle. Fifty participants completed a within participant experiment varying vehicle yielding, conditional external Human-Machine Interface (eHMI) logic, relative pedestrian order, and five spacings from 2 to 10~m. Participants pressed a controller trigger whenever they judged that initiating a crossing would be unsafe. The primary outcome was the percentage of a fixed five second interval before vehicle passage classified as unsafe. A participant clustered marginal binomial model showed that yielding reduced predicted perceived unsafety by 38.71--52.66 percentage points across the four eHMI and order contexts, with Holm adjusted p<0.001 throughout. Conditional eHMI logic reduced perceived unsafety by 9.30 points in yielding trials where the participant was first in the vehicle's path (95% CI [-14.85,-3.75], adjusted p=0.004). A 2,000 sample participant bootstrap supported this contrast (95% percentile interval [-15.31,-4.25]) and all four yielding contrasts. No statistically reliable eHMI effect was found in either non-yielding order condition or in the yielding trials where the avatar was first. Complete model repetitions at trigger thresholds of 0.05, 0.10, and 0.50 produced the same substantive conclusions. Analyses that held participant position constant or aligned data to vehicle events did not support a consistent independent spacing effect. For pedestrian safety assessment, yielding kinematics remain the dominant cue, and any eHMI benefit should be evaluated across multipedestrian geometries rather than assumed to generalise across crossing contexts."
+suppmat: https://doi.org/10.4121/586a7127-0616-41da-9074-1476b764e587
+abstract: "Pedestrians often wait at the kerb next to others, but most research on communication between automated vehicles (AVs) and pedestrians has studied one pedestrian at a time. With two pedestrians, it may be unclear which one a stopping vehicle, or its external human–machine interface (eHMI), is responding to. In virtual reality, 50 participants stood next to a stationary virtual pedestrian (avatar) while an AV approached. We varied whether the AV yielded, whether its light-bar eHMI was on, which pedestrian stood first in the AV’s path, and the distance between them (2–10 m). Participants held a trigger whenever starting to cross felt unsafe; the outcome was the share of the last five seconds before the AV passed them rated unsafe. As expected, perceived crossing risk was lower when the AV yielded (by 38.71 to 52.66 percentage points). The eHMI reduced perceived crossing risk only when the AV yielded, and clearly so only when the participant stood first (9.32 percentage points), but the difference between positions was only weakly supported. Distance had no consistent effect. eHMIs should therefore be evaluated with a clear vehicle movement and in situations where the AV could be responding to more than one pedestrian."
 ---
