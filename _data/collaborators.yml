@@ -40,6 +40,11 @@
   institution: Augusta University
   institution_url: https://www.augusta.edu/faculty/directory/view.php?id=ZWANG1
 
+- name: Tanvir Ahmed
+  field: Computer Science
+  institution: Augusta University
+  institution_url: https://www.augusta.edu/ccs/
+
 - name: Ignacio Carlucho
   name_url: https://ignaciocarlucho.github.io/
   field: Reinforcement Learning, Robotics

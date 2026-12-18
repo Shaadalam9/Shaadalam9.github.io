@@ -2,7 +2,7 @@
 # venue: short name on the card; conf: full name; paper: file name in _publications (links the talk to its paper);
 # lat/lng: where it took place (shown on the map); online: true if presented remotely.
 - authors: Alam, M. S., Rouchitsas, A., & Bazilinskyy, P.
-  title: "What Pedestrians Lack Around the World: Auditing Street Infrastructure in 75 Cities with On-Device Vision-Language Models"
+  title: "What Pedestrians Lack Around the World: Auditing Street Infrastructure in Dashcam Video from 75 Cities with Vision-Language Models"
   venue: IHIET-AI 2027
   conf: "19th International Conference on Human Interaction and Emerging Technologies (IHIET-AI 2027)"
   city: Palma de Mallorca

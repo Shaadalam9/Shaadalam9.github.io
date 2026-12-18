@@ -32,8 +32,9 @@
   // Mini bar chart: one series, baseline-anchored bars with rounded tops, year under each bar.
   box.querySelectorAll('.bar-chart').forEach(function (el) {
     var data = JSON.parse(el.getAttribute('data-values')), ys = [];
-    var lo = Math.min.apply(null, Object.keys(data).map(Number));
-    for (var y = lo; y <= thisYear; y++) ys.push(y);
+    var keys = Object.keys(data).map(Number);
+    var lo = Math.min.apply(null, keys), hi = Math.max(thisYear, Math.max.apply(null, keys));
+    for (var y = lo; y <= hi; y++) ys.push(y);
     var max = Math.max.apply(null, ys.map(function (y) { return data[y] || 0; })) || 1;
     var W = 200, H = 64, padB = 14, padT = 4, gap = 6;
     var bw = Math.min(26, (W - gap * (ys.length - 1)) / ys.length);
