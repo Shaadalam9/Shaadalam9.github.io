@@ -3,5 +3,6 @@
   author  = {Alam, Md Shadab and Zhang, Linghan and Li, Jiahui and Dou, Fei and Bazilinskyy, Pavlo},
   journal = {Traffic Injury Prevention},
   year    = {2026},
-  note    = {Accepted for publication}
+  doi     = {10.1080/15389588.2026.2782087},
+  url     = {https://doi.org/10.1080/15389588.2026.2782087}
 }
