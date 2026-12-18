@@ -1,9 +1,12 @@
-@article{jose2023navigatingoceandrlpath,
-      title={Navigating the Ocean with DRL: Path following for marine vessels}, 
-      author={Jose, Joel and Alam, Md Shadab and Somayajula, Abhilash Sharma},
-      year={2023},
-      doi={10.48550/arXiv.2310.14932}
-      archivePrefix={arXiv},
-      primaryClass={eess.SY},
-      url={https://arxiv.org/abs/2310.14932}, 
+@inproceedings{jose2023navigatingoceandrlpath,
+  title         = {Navigating the Ocean with {DRL}: Path following for marine vessels},
+  author        = {Jose, Joel and Alam, Md Shadab and Somayajula, Abhilash Sharma},
+  booktitle     = {Proceedings of the Sixth International Conference in Ocean Engineering (ICOE2023)},
+  address       = {Aachen, Germany},
+  year          = {2023},
+  doi           = {10.48550/arXiv.2310.14932},
+  archivePrefix = {arXiv},
+  eprint        = {2310.14932},
+  primaryClass  = {eess.SY},
+  url           = {https://arxiv.org/abs/2310.14932}
 }

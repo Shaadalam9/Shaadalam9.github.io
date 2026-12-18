@@ -416,11 +416,20 @@ a.btn-abstract:hover, a.btn-bib:hover {
   padding: 0;
 }
 
-.pub-copy {
-  position: absolute;
-  top: 8px;
-  right: 8px;
+.cite-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+
+.cite-tabs, .cite-actions { display: flex; gap: 4px; }
+
+.cite-tab, .pub-copy, .cite-dl {
   font-size: 12px;
+  line-height: 1.6;
   padding: 1px 10px;
   border: 1px solid var(--border);
   border-radius: 4px;
@@ -428,8 +437,22 @@ a.btn-abstract:hover, a.btn-bib:hover {
   color: var(--text);
 }
 
-.pub-copy:hover {
+.cite-tab:hover, .pub-copy:hover, .cite-dl:hover { border-color: var(--accent); }
+
+.cite-tab.active {
+  background: var(--accent);
   border-color: var(--accent);
+  color: #fff;
+}
+
+.cite-apa {
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--text);
+  padding-left: 2em;
+  text-indent: -2em;
+  margin-bottom: 8px;
+  word-break: break-word;
 }
 
 @import "site";

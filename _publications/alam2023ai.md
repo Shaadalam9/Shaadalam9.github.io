@@ -1,6 +1,6 @@
 ---
 layout: publication
-title: "AI on the water: Applying drl to autonomous vessel navigation"
+title: "AI on the water: Applying DRL to autonomous vessel navigation"
 authors: Alam, M. S., Sanjeev Kumar, R.S., Somayajula, A.
 pdf: alam2023ai
 image: alam2023ai.jpg
