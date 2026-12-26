@@ -5,7 +5,7 @@ repo: https://github.com/crowd-dataset/crowd
 paper: https://dl.acm.org/doi/10.1145/3744333.3747827
 kaggle: https://www.kaggle.com/datasets/anonymousauthor123/pedestrian-in-youtubepyt
 globe_data: https://bazilinskyy.github.io/js/crowd-globe.json
-localities: 12015
+localities: 12264
 countries: 241
-hours: 41182
-videos: 95915
+hours: 41599
+videos: 97546
